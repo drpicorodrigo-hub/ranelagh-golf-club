@@ -1,0 +1,6 @@
+{
+  "name": "Ranelagh Golf Club — Campaña de Conscripción 2026",
+  "description": "Tu segunda casa. Tu cancha de leyenda. Sumate al Ranelagh Golf Club: 27 hoyos sin esperas, Golf Indoor, Escuela de Menores e ingreso sin cargo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
